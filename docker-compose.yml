@@ -1,0 +1,8 @@
+services:
+  buyer-portal-api:
+    build: .
+    container_name: buyer-portal-api
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8794:8794"
+    mem_limit: 160m
